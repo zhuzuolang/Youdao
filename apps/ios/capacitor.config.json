@@ -1,0 +1,10 @@
+{
+  "appId": "com.zhuzuolang.youdao",
+  "appName": "游岛",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "preferredContentMode": "mobile",
+    "backgroundColor": "#e9f3ff"
+  }
+}
